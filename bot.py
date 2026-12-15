@@ -11,7 +11,7 @@ from aiogram.types import (
 )
 
 # ================= НАСТРОЙКИ (ЗАПОЛНИТЕ СВОИМИ ДАННЫМИ) =================
-BOT_TOKEN = "9035941301:AAEcMy3soM8fsdFEdVTYW4nfZ78jWVLuSSs"
+BOT_TOKEN = "9035941301:AAEZZV3e9-YQF7DM5qsCfavXT02zkzHQytk"
 PAY_TOKEN = "Test"
 ADMIN_ID = 729503232
 CHANNEL_ID = -1003940048482
